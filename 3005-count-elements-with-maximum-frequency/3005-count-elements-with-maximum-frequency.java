@@ -16,6 +16,7 @@ class Solution {
                 mode=currentKey;
             }
         }
+        // yaha pe hint lena para thoda... total k liye , but thoda click hua tha count ka but pata ni tha kese karna tha...
         int total=0;
         for(int count:freq.values()){
             if(count==maxf){
